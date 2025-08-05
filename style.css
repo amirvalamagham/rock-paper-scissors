@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #31293d;
+    background-image: url("data:image/svg+xml,%3Csvg width='42' height='44' viewBox='0 0 42 44' xmlns='http://www.w3.org/2000/svg'%3E%3Cg id='Page-1' fill='none' fill-rule='evenodd'%3E%3Cg id='brick-wall' fill='%2347a148' fill-opacity='0.4'%3E%3Cpath d='M0 0h42v44H0V0zm1 1h40v20H1V1zM0 23h20v20H0V23zm22 0h20v20H22V23z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+h1 {
+    font-size: 4vw;
+    margin-top: 10px;
+    background-color: #000000;
+    color: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+
+}
+
+.main {
+    margin: 7vh 0;
+    background-color: #fff;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 50%;
+    min-width: 50%;
+}
+
+.main h3 {
+    text-transform: uppercase;
+    letter-spacing: 7px;
+}
+
+strong {
+    text-transform: uppercase;
+}
+
+.bts-container {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin: 3vh 0;
+}
+
+button {
+    all: unset
+}
+
+img {
+    width: 8vw;
+    height: 20vh;
+    cursor: pointer;
+}
+
+.result {
+    margin: 6vh 0;
+    text-transform: uppercase;
+    line-height: 7vw;
+}
+
+.result img {
+    width: 6vw;
+    height: 8vh;
+}
+
+strong {
+    font-size: 3.5vw;
+    padding: 2vh 3vw;
+}
+
+.win {
+    background-color: rgb(7, 97, 7);
+    border-radius: 5px;
+    color: #fff;
+}
+
+.lose {
+    background-color: rgb(141, 9, 9);
+    border-radius: 5px;
+    color: #fff;
+}
+
+.tie {
+    background-color: rgb(95, 95, 95);
+    border-radius: 5px;
+    color: #fff;
+}
+
+.scores {
+    margin-top: 15px;
+}
+
+.reset {
+    background-color: #31293d;
+    margin-top: 2.5vh;
+    color: #fff;
+    padding: 2vh 2.7vw;
+    text-align: center;
+    border-radius: 10px;
+    cursor: pointer;
+    display: none;
+}
+
+.reset:hover {
+    filter: brightness(80%);
+}
+
+.reset:active {
+    transform: scale(.9);
+
+}
+
+@media screen and (max-width:768px) {
+    h1 {
+        padding: 20px;
+        letter-spacing: 2px;
+        margin: 20px;
+    }
+    h3{
+        text-align: center;
+    }
+    .main {
+        margin: 45px;
+    }
+
+}
+
